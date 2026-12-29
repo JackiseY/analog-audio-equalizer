@@ -1,7 +1,7 @@
 # Three-band analog audio equalizer
 
 **Purdue University · ECE 20007 · Fall 2024**  
-[Project page](https://jingboyue.com/projects/#ece-20007) · [Circuit schematic](figures/schematic.png) · [All 17 original images](figures/)
+[Project page](https://jingboyue.com/projects/#ece-20007) · [Filter measurements](#filter-measurements) · [Oscilloscope waveforms](#oscilloscope-waveforms)
 
 A breadboard prototype splits an audio signal into bass, midrange and treble paths. Each path has a separate level control. A summing amplifier combines the three signals, and a master control sets the level sent to an LM386 speaker amplifier.
 
@@ -46,8 +46,4 @@ Each row pairs captures at the same nominal test frequency. The generator amplit
 
 CH1 reads 1.7486 V RMS and CH2 reads 1.7482 V RMS.
 
-## Circuit drawing
-
-[![Original circuit drawing with three parallel filters, summing stage and speaker amplifier](figures/schematic.png)](figures/schematic.png)
-
-All 14 instrument captures, both photographs and the schematic were extracted directly from the December 2024 report. Figure numbers follow the report.
+The 14 oscilloscope captures and two photographs shown here come from the December 2024 project report. Figure numbers follow the report.
